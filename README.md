@@ -2,7 +2,7 @@
 
 A test repository for learning the GitHub pull request workflow.
 
-## Whats included
+## What's included
 
 - This README
 - A simple greeting script
@@ -15,6 +15,6 @@ Run the greeting script:
 python greet.py
 ```
 
-## Contribuing
+## Contributing
 
 Contributions welcome! Open a pull request to get started.
